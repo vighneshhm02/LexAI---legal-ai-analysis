@@ -1,0 +1,24 @@
+NON-DISCLOSURE AGREEMENT (SAMPLE)
+
+This Non-Disclosure Agreement is entered into between Alpha Labs Pvt Ltd and Beta Systems Pvt Ltd, effective January 1, 2026.
+
+1. Confidential Information
+Both parties agree to treat all technical, legal, and commercial information as confidential and to use such information solely for evaluation of a potential partnership.
+
+2. Payment Terms
+If services are executed under a follow-on statement of work, invoices shall be paid within 30 days of receipt. Late payment may attract a penalty of 1.5% per month.
+
+3. Term and Termination
+This agreement remains in force for 24 months. Either party may terminate for cause upon material breach if the breach is not cured within 15 days of written notice.
+
+4. Liability and Indemnification
+Each party shall be liable for direct damages caused by breach of confidentiality. The receiving party agrees to indemnify the disclosing party for losses arising from unauthorized disclosure.
+
+5. Limitation of Liability
+Except for confidentiality breach and willful misconduct, aggregate liability shall not exceed fees paid under the applicable statement of work.
+
+6. Governing Law and Jurisdiction
+This agreement shall be governed by the laws of India and subject to exclusive jurisdiction of the courts in Bengaluru. Disputes may be resolved through arbitration before litigation.
+
+7. Waiver
+Failure to enforce any right shall not operate as a waiver of that right.
